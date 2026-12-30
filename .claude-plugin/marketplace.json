@@ -1,0 +1,6 @@
+{
+  "name": "agent-orbs",
+  "description": "Live progress for every Claude Code agent, above the message box",
+  "owner": { "name": "rnrepo" },
+  "plugins": [{ "name": "agent-orbs", "source": "./" }]
+}

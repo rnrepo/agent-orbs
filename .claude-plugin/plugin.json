@@ -1,0 +1,11 @@
+{
+  "name": "agent-orbs",
+  "version": "1.0.0",
+  "description": "Live progress for every Claude Code agent, above the message box: who is working, who needs you, and who is done.",
+  "author": { "name": "rnrepo" },
+  "homepage": "https://github.com/rnrepo/agent-orbs",
+  "repository": "https://github.com/rnrepo/agent-orbs",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-code-hooks", "claude-code-plugin", "claude-code-plugins", "claude-code-mod", "claude-mods", "claude-code-mods"],
+  "types": "./types/index.d.ts"
+}
