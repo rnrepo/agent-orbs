@@ -179,6 +179,8 @@ Bug reports and ideas are welcome in [Issues](https://github.com/rnrepo/agent-or
 
 Agent Orbs is an edited version of [savvy-progress](https://github.com/JohnnyVizz/claude-kit/tree/main/plugins/savvy-progress) by [JohnnyVizz](https://github.com/JohnnyVizz), used under the MIT License. The orbs, the agent rows inside the bar and the all-chats view were added here. The way the bar changes colour was inspired by plan-progress from [zycck/claude-mods](https://github.com/zycck/claude-mods); none of its code is used.
 
+Built with [Claude Code](https://claude.com/claude-code).
+
 This is an unofficial community project, not affiliated with Anthropic.
 
 ## License
