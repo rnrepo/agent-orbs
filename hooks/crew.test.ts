@@ -196,6 +196,8 @@ test('every sign is one film, moved on by whole frames', async () => {
     const bits = bytes[head]! | (bytes[head + 1]! << 8) | (bytes[head + 2]! << 16) | (bytes[head + 3]! << 24)
     expect([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]).toEqual([SIGN, SIGN * frames])
     expect(filmOf(mood as keyof typeof FILMS)).toContain(`steps(${frames})`)
+    // The app freezes an endless animation while the system is set to reduce motion.
+    expect(filmOf(mood as keyof typeof FILMS)).not.toContain('infinite')
   }
 })
 

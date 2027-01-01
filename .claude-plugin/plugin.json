@@ -1,6 +1,6 @@
 {
   "name": "agent-orbs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Live progress for every Claude Code agent, above the message box: who is working, who needs you, and who is done.",
   "author": { "name": "rnrepo" },
   "homepage": "https://github.com/rnrepo/agent-orbs",

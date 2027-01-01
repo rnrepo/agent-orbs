@@ -28,12 +28,14 @@ export const FILMS: Record<Mood, { frames: number; webp: string }> = {
 
 /**
  * What an agent's row starts with, as the inside of an SVG: a film that is moved on
- * by one frame at a time. It moves even when the system is set to reduce motion.
+ * by one frame at a time. It moves even when the system is set to reduce motion:
+ * the app then stops every `infinite` animation in a picture, so the film is given a day's worth of turns.
  */
 export const filmOf = (mood: Mood): string => {
   const { frames, webp } = FILMS[mood]
+  const length = frames / 25
   return `<style>
-image{animation:film ${frames / 25}s steps(${frames}) infinite}
+image{animation:film ${length}s steps(${frames}) ${Math.ceil(86400 / length)}}
 @keyframes film{to{transform:translateY(-${frames * SIGN}px)}}
 </style><image width="${SIGN}" height="${frames * SIGN}" href="data:image/webp;base64,${webp}"/>`
 }
